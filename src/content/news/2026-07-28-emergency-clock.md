@@ -9,15 +9,14 @@ tags: ["layouts", "runsam", "training"]
 draft: false
 ---
 
-Reference for [RunSam.com](https://runsam.com) layout **14426**.
+<iframe
+ src="https://iframe.wwds.co/?campId=14426"
+ title="Cartoon Countdown Timer Preview"
+ loading="lazy"
+ allowfullscreen>
+</iframe>
 
-## Preview temporarily unavailable
-
-The embedded preview is temporarily unavailable while its viewing access is reviewed.
-
-## Get help with this layout
-
-Contact [EditNew Support](https://support.editnew.ca) and include layout number **14426**. If you are reporting a problem, describe what you expected to see and what appeared in your browser or on the display.
+<a href="https://www.runsam.com/layouts/rc/14426/21627D73-AC35-46D0-B415-D66B8417A1B7"><img src="https://media.wwds.co/u/3ec08d67-558a-46b8-91a5-69d0eca16be4.png" alt="Open the Emergency Clock remote control" width="150" height="150"></a>
 
 ## About EditNew
 
