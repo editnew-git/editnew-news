@@ -1,6 +1,6 @@
 ---
 title: "Cartoon Countdown Timer Preview"
-subheadline: "RunSAM layout 14426"
+subheadline: "Preview the Cartoon Countdown layout"
 date: "2026-07-28"
 slug: "2026-07-28-emergency-clock"
 image: "/images/news/placeholder.jpg"
