@@ -17,6 +17,8 @@ The team plans to revise 911clock.com so it explains the classroom clock rather 
 
 No national rollout or institutional funding commitment was confirmed in the discussion. These items remain planned work for the team.
 
+[Pressly video](https://www.youtube.com/watch?v=N-uPXh5l72Y)
+
 ## About EditNew
 
 Editnew Inc. is a technology company specializing in new media, with a focus on digital signage and emergency communication solutions. We help organizations and reseller partners deploy, manage, and support reliable information and notification systems.
